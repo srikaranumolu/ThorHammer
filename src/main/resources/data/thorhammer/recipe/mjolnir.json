@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "U",
+    "R"
+  ],
+  "key": {
+    "U": "thorhammer:uru_block",
+    "R": "minecraft:breeze_rod"
+  },
+  "result": {
+    "id": "thorhammer:mjolnir",
+    "count": 1
+  }
+}

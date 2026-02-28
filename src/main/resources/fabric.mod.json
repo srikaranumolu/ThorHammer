@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "thorhammer",
+  "version": "${version}",
+  "name": "ThorHammer",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/thorhammer/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.srikara.thorhammer.client.ThorhammerDataGenerator"
+    ],
+    "client": [
+      "org.srikara.thorhammer.client.ThorhammerClient"
+    ],
+    "main": [
+      "org.srikara.thorhammer.Thorhammer"
+    ]
+  },
+  "mixins": [
+    "thorhammer.mixins.json",
+    {
+      "config": "thorhammer.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

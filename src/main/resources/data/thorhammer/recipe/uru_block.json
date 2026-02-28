@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UUU",
+    "UUU",
+    "UUU"
+  ],
+  "key": {
+    "U": "thorhammer:uru"
+  },
+  "result": {
+    "id": "thorhammer:uru_block",
+    "count": 1
+  }
+}
